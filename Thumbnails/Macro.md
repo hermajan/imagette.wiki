@@ -1,6 +1,7 @@
 <p id="wiki-perex">Macro for template engine <a href="https://latte.nette.org/">Latte</a> which can create thumbnail images.</p>
 
 ## Installation
+### Nette
 * If you use [Nette](https://nette.org/), add to `config.neon` this:
 ```neon
 extensions:
@@ -36,7 +37,8 @@ imagette:
 		formats: [Nette\Utils\Image::WEBP]
 ```
 
-* If you use only [Latte](https://latte.nette.org/), install it like this:
+### Latte
+If you use only [Latte](https://latte.nette.org/), install it like this:
 ```php
 <?php
 $latte = new Latte\Engine;
