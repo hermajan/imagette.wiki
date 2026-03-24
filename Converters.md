@@ -2,12 +2,12 @@
 
 They have common methods:
 ```php
-// $converter is instance of Imagette/Converters/Converter. It is one of the converters below.
+// $converter is an instance of Imagette/Converters/Converter. It is one of the converters below.
 
 /**
  * Converts folder with images to some format.
  * @param string $path Path to file.
- * @param bool $replace True if converted file should be replaced, false otherwise.
+ * @param bool $replace True if a converted file should be replaced, false otherwise.
  * @param array $masks Masks where search for files. See <https://doc.nette.org/en/utils/finder#toc-wildcards>.
 */
 $converter->convert($path, $replace);
@@ -15,7 +15,7 @@ $converter->convert($path, $replace);
 /**
  * Converts folder with images to some format.
  * @param string $path Path to file.
- * @param bool $replace True if converted file should be replaced, false otherwise.
+ * @param bool $replace True if a converted file should be replaced, false otherwise.
  * @param array $masks Masks where search for files. See <https://doc.nette.org/en/utils/finder#toc-wildcards>.
  */
 $converter->convertFolder($path, $replace, $masks);
