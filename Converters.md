@@ -1,38 +1,45 @@
 <p id="wiki-perex">They are used for converting images to some other formats.</p>
 
-They have common methods:
+They have common methods inherited from `Imagette\Converters\Converter`:
 ```php
-// $converter is an instance of Imagette/Converters/Converter. It is one of the converters below.
-
 /**
- * Converts folder with images to some format.
+ * Converts image to the specific format.
  * @param string $path Path to file.
  * @param bool $replace True if a converted file should be replaced, false otherwise.
- * @param array $masks Masks where search for files. See <https://doc.nette.org/en/utils/finder#toc-wildcards>.
+ * @return bool True if the image is converted, false otherwise.
 */
-$converter->convert($path, $replace);
+$converter->convert(string $path, bool $replace = false): bool;
 
 /**
- * Converts folder with images to some format.
- * @param string $path Path to file.
+ * Converts folder with images to the specific format.
+ * @param string $path Path to folder.
  * @param bool $replace True if a converted file should be replaced, false otherwise.
  * @param array $masks Masks where search for files. See <https://doc.nette.org/en/utils/finder#toc-wildcards>.
  */
-$converter->convertFolder($path, $replace, $masks);
+$converter->convertFolder(string $path, bool $replace = false, array $masks = ["*"]): void;
 ```
 
 ## AvifConverter
-Converts image to [AVIF](https://en.wikipedia.org/wiki/AVIF). Because of [function imageavif](https://www.php.net/manual/en/function.imageavif.php) it is available from PHP 8.1.
+Converts image to [AVIF](https://en.wikipedia.org/wiki/AVIF).
 
-Use it like this:
+**Requirements:**
+- PHP 8.1 or higher (uses `imageavif` function).
+
+**Usage:**
 ```php
 $converter = new \Imagette\Converters\AvifConverter();
+$converter->convert('path/to/image.jpg');
 ```
 
 ## WebpConverter
 Converts image to [WebP](https://en.wikipedia.org/wiki/WebP).
 
-Use it like this:
+**Implementation Details:**
+- It uses `WebPConvert\Convert\Converters\Stack` for high-quality conversion using available system libraries (`cwebp`, `vips`, `imagick`, etc.).
+- If the stack conversion fails, it falls back to standard `Nette\Utils\Image` saving.
+
+**Usage:**
 ```php
 $converter = new \Imagette\Converters\WebpConverter();
+$converter->convert('path/to/image.jpg');
 ```
