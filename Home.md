@@ -1,7 +1,5 @@
 <p id="wiki-perex">🖼️ Library for handling images, generating thumbnails, and format conversion in the <a href="https://nette.org">Nette Framework</a>.</p>
 
-Welcome to the **Imagette** documentation. This library provides a robust set of tools to simplify image management in your PHP applications.
-
 ## 🚀 Installation
 
 Install the package via [Composer](https://getcomposer.org):
