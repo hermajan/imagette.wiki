@@ -1,6 +1,6 @@
-<p id="wiki-perex">🖼️ Library for handling images, generating thumbnails, and format conversion in the <a href="https://nette.org">Nette Framework</a>.</p>
+<p id="wiki-perex">Library for handling images, generating thumbnails, and format conversion in the <a href="https://nette.org">Nette Framework</a>.</p>
 
-## 🚀 Installation
+## 📥 Installation
 
 Install the package via [Composer](https://getcomposer.org):
 ```bash
@@ -18,7 +18,7 @@ extensions:
 
 ## 📚 Documentation Sections
 
-### 🛠️ Core Components
+### 🧩 Core Components
 *   **[Thumbnails](Thumbnails/Thumbnail)**: Intelligent image resizing, caching, and template-based generation.
 *   **[Latte Macro](Thumbnails/Macro)**: Using the `{thumbnail}` tag to automate image delivery in templates.
 *   **[Converters](Converters)**: Seamlessly transform images into modern formats like **WebP** and **AVIF**.
