@@ -1,3 +1,4 @@
+<i id="wiki-icon">☕</i>
 <p id="wiki-perex">Macro for template engine <a href="https://latte.nette.org/">Latte</a> which can create thumbnail images.</p>
 
 ## Installation
