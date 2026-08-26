@@ -1,3 +1,4 @@
+<i id="wiki-icon">🖼️</i>
 <p id="wiki-perex">Class for image and file existence and validity checking.</p>
 
 The `Imagette\Picture` class provides simple static methods for checking if a file exists and if it can be opened as an image.
