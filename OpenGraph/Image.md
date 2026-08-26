@@ -1,3 +1,4 @@
+<i id="wiki-icon">🪞</i>
 <p id="wiki-perex">Class which converts images for OpenGraph usage.</p>
 
 The `Imagette\OpenGraph\Image` class helps you prepare images for social sharing by resizing them to the recommended OpenGraph aspect ratio (1.91:1) and adding a background if necessary.
