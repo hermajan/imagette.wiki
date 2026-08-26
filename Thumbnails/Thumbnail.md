@@ -1,3 +1,4 @@
+<i id="wiki-icon">👍</i>
 <p id="wiki-perex">Class which creates image thumbnails.</p>
 
 The `Imagette\Thumbnails\Thumbnail` class is a static service designed to handle image resizing, caching, and multi-format conversion.
