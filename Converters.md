@@ -1,4 +1,5 @@
-<p id="wiki-perex">They are used for converting images to some other formats.</p>
+<i id="wiki-icon">🪄</i>
+<p id="wiki-perex">Converting images to some other formats.</p>
 
 They have common methods inherited from `Imagette\Converters\Converter`:
 ```php
