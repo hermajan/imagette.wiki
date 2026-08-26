@@ -1,3 +1,4 @@
+<i id="wiki-icon">🏠</i>
 <p id="wiki-perex">Library for handling images, generating thumbnails, and format conversion in the <a href="https://nette.org">Nette Framework</a>.</p>
 
 ## 📥 Installation
